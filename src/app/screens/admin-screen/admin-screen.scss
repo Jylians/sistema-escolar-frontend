@@ -1,0 +1,26 @@
+/* Título, alertas y botones de acción compartidos con las demás pantallas de listado */
+@use '../../shared/styles/listado';
+
+/* =========================
+   Tabla de Bootstrap 5
+   ========================= */
+.tabla-bootstrap {
+  background: var(--table-bg, #fff);
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+  overflow-x: auto;
+
+  table {
+    min-width: 900px;
+  }
+
+  th {
+    font-family: Nexa-Bold;
+    white-space: nowrap;
+  }
+
+  td {
+    font-family: Nexa;
+    font-size: 0.95rem;
+  }
+}

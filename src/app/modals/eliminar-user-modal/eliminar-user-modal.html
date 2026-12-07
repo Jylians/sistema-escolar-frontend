@@ -1,0 +1,13 @@
+<h2 mat-dialog-title>Eliminar {{ data.rol }}</h2>
+<mat-dialog-content>
+  <p>¿Seguro que deseas eliminar a <strong>{{ data.nombre }}</strong>?</p>
+  @if (data.rol === 'administrador') {
+    <p class="nota">El administrador se desactivará y ya no podrá iniciar sesión.</p>
+  } @else {
+    <p class="nota">Esta acción no se puede deshacer.</p>
+  }
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button type="button" class="btn btn-secondary me-2" (click)="cerrar(false)">Cancelar</button>
+  <button type="button" class="btn btn-danger" (click)="cerrar(true)">Eliminar</button>
+</mat-dialog-actions>
