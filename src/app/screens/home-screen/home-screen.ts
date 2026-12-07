@@ -59,6 +59,13 @@ export class HomeScreen implements OnInit {
         icono: 'people',
         ruta: '/maestros'
       });
+
+      accesos.push({
+        titulo: 'Gráficas',
+        descripcion: 'Consulta las estadísticas de usuarios, materias y edades.',
+        icono: 'bar_chart',
+        ruta: '/graficas'
+      });
     }
 
     if (this.authService.canSeeStudentItems()) {

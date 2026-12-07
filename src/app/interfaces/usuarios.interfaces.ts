@@ -153,3 +153,23 @@ export interface DatosAlumno {
   ocupacion: string;
   rol?: string;
 }
+
+// ---- Gráficas ----
+
+// Un punto de una gráfica: etiqueta (eje X o sector) y su total
+export interface DatoGrafica {
+  etiqueta: string;
+  total: number;
+}
+
+// Respuesta de GET /estadisticas/
+export interface EstadisticasApi {
+  usuarios_por_rol: {
+    administradores: number;
+    maestros: number;
+    alumnos: number;
+  };
+  materias_mas_impartidas: DatoGrafica[];
+  maestros_por_area: DatoGrafica[];
+  alumnos_por_edad: DatoGrafica[];
+}

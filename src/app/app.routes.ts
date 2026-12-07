@@ -63,6 +63,13 @@ export const routes: Routes = [
         data: { expectedRoles: ['administrador', 'maestro'] },
         loadComponent: () => import('./screens/maestros-screen/maestros-screen').then(m => m.MaestrosScreen),
       },
+      // Gráficas con ng2-charts: el backend solo las permite a administrador y maestro
+      {
+        path: 'graficas',
+        canActivate: [authGuard],
+        data: { expectedRoles: ['administrador', 'maestro'] },
+        loadComponent: () => import('./screens/graficas-screen/graficas-screen').then(m => m.GraficasScreen),
+      },
     ]
   },
 
